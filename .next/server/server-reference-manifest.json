@@ -1,0 +1,22 @@
+{
+  "node": {
+    "5c4cdc4dfc176f2f75427fe8c9fcdf0c13530603": {
+      "workers": {
+        "app/blog/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cprofi%5C%5CCascadeProjects%5C%5Csehapostmart%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Carticles.ts%22%2C%5B%22getArticleViewCount%22%2C%22incrementArticleViewCount%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/blog/[id]/page": "rsc"
+      }
+    },
+    "83697c9cf4e132cb23e972214cc88a7401137d52": {
+      "workers": {
+        "app/blog/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22C%3A%5C%5CUsers%5C%5Cprofi%5C%5CCascadeProjects%5C%5Csehapostmart%5C%5Csrc%5C%5Clib%5C%5Cactions%5C%5Carticles.ts%22%2C%5B%22getArticleViewCount%22%2C%22incrementArticleViewCount%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/blog/[id]/page": "rsc"
+      }
+    }
+  },
+  "edge": {},
+  "encryptionKey": "yo7Y/rljFf0iXl5TpbiILL6ZbWDFBaR3b5GqM1RA4Co="
+}
